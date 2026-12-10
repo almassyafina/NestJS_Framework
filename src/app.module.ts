@@ -20,6 +20,9 @@ import { OrdersModule } from './orders/orders.module.js';
 import { OrderItemsModule } from './order-items/order-items.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { ShipmentsModule } from './shipments/shipments.module.js';
+import { RolesModule } from './roles/roles.module.js';
+import { PermissionsModule } from './permissions/permissions.module.js';
+import { CommonModule } from './common/common.module.js';
 
 @Module({
   imports: [BooksModule, 
@@ -75,6 +78,12 @@ OrderItemsModule,
 PaymentsModule,
     
 ShipmentsModule,
+    
+RolesModule,
+    
+PermissionsModule,
+    
+CommonModule,
 
   ],
   controllers: [AppController],
